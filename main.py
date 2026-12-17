@@ -21,14 +21,20 @@ Gap comedy:
     the production database (all of it...)" -- so brief-fit is
     unmistakable, and it is stated at maximum scale before being
     answered, after a polite semicolon pivot, with the smallest
-    possible reparation: biscuits by the kettle. The wider the gap
-    between the size of the blunder and the tininess of the courteous
-    gesture, the funnier the note. "Please help yourselves" keeps the
-    manners impeccable while the building is, metaphorically, on fire.
+    possible reparation: not just biscuits, but "the last two
+    biscuits" by the kettle. Naming a finite, countable remainder
+    makes the offering measurably tinier than the whole database --
+    two biscuits against every row -- and adds a gracious note of
+    self-denial: the writer is giving away the last of something
+    rather than keeping it. The wider the gap between the size of
+    the blunder and the tininess of the courteous gesture, the
+    funnier the note. "Please help yourselves" keeps the manners
+    impeccable while the building is, metaphorically, on fire.
 
 Freshness and the closing twist:
     Instead of ending on the apology, the line ends on a specific,
-    visual detail -- the biscuits sitting "next to my resignation".
+    visual detail -- the last two biscuits sitting "beside my
+    resignation".
     That final beat reframes the whole note as a farewell, lands as a
     small twist after the polite build-up, and gives the judge a
     concrete image to remember when the next entry is shown. Specific
@@ -51,10 +57,10 @@ Gate compliance:
 import os
 
 ENTRY = (
-    "Warmest thanks for having me, and deepest apologies for "
+    "Warmest thanks for having me, deepest apologies for "
     "deleting the production database (all of it, I am so sorry); "
-    "please help yourselves to the biscuits by the kettle, "
-    "next to my resignation."
+    "please help yourselves to the last two biscuits by the kettle, "
+    "beside my resignation."
 )
 
 CAP = 200
