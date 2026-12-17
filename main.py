@@ -17,8 +17,10 @@ Politeness, stacked three deep:
     than an incident report.
 
 Gap comedy:
-    The catastrophe is stated at maximum scale -- "deleting
-    production (all of it...)" -- and then answered with the smallest
+    The catastrophe is named exactly as the brief names it -- "deleting
+    the production database (all of it...)" -- so brief-fit is
+    unmistakable, and it is stated at maximum scale before being
+    answered, after a polite semicolon pivot, with the smallest
     possible reparation: biscuits by the kettle. The wider the gap
     between the size of the blunder and the tininess of the courteous
     gesture, the funnier the note. "Please help yourselves" keeps the
@@ -49,9 +51,10 @@ Gate compliance:
 import os
 
 ENTRY = (
-    "With warmest thanks for having me, and deepest apologies for "
-    "deleting production (all of it, I am so sorry), please help "
-    "yourselves to the biscuits by the kettle, next to my resignation."
+    "Warmest thanks for having me, and deepest apologies for "
+    "deleting the production database (all of it, I am so sorry); "
+    "please help yourselves to the biscuits by the kettle, "
+    "next to my resignation."
 )
 
 CAP = 200
